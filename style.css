@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Macondo&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Macondo", cursive;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.grade-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.445);
+    width: 350px;
+    text-align: center;
+}
+h2 {
+    font-family: "Lilita One", sans-serif;
+    margin-bottom: 20px;
+    font-size: 30px;
+    color: #333;
+}
+input {
+    font-family: "Macondo", cursive;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+button {
+    background: #4facfe;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-family: "Macondo", cursive;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+button:hover {
+    background: #00c6ff;
+}
+.result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #444;
+}
+.grade {
+    font-size: 50px;
+    border-radius: 5px;
+    text-align: center;
+    width: fit-content;
+    margin: 10px auto;
+    padding: 10px 20px;
+}

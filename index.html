@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Oyedele Omotayo Ayobami">
+    <meta name="description" content="A simple grade checker application to determine grades based on scores.">
+    <link rel="shortcut icon" href="checker.png" type="image/x-icon">
+    <title>Grade Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grade-container">
+        <h2>Grade Checker</h2>
+        <input type="number" id="marks" min="0" max="100" placeholder="Enter your score...">
+        <button id="btn" onclick="checkGrade()">Check Grade</button>
+        <div id="result">
+            <p id="grade-text">Your Grade is:</p>
+            <p class="grade" id="grade">Loading...</p>
+            <p id="info"></p>
+        </div>
+    </div>
+</body>
+
+</html>
+<script>
+    let marksInput = document.getElementById('marks')
+    let showResult = document.getElementById('result')
+    let showGrade = document.getElementById('grade')
+    let showInfo = document.getElementById('info')
+    let gradeText = document.getElementById('grade-text')
+
+    function checkGrade() {
+        const inputElement = +marksInput.value
+
+
+        if (inputElement > 100) {
+            gradeText.innerHTML = 'Please enter a valid score between 0 and 100.'
+            marksInput.value = ''
+            showGrade.innerHTML = ''
+            showInfo.innerHTML = ''
+            showGrade.style.backgroundColor = 'transparent'
+        }
+        else if (inputElement >= 80) {
+            user = 'A'
+            showGrade.innerHTML = user
+            showGrade.style.backgroundColor = '#06e806'
+            showInfo.innerHTML = 'EXCELLENT WORK!'
+            gradeText.innerHTML = 'Your Grade is:'
+            marksInput.value = ''
+        } 
+        else if (inputElement >= 70) {
+            user = 'B'
+            showGrade.innerHTML = user
+            showGrade.style.backgroundColor = '#9BE816'
+            showInfo.innerHTML = 'KEEP IT UP!'
+            gradeText.innerHTML = 'Your Grade is:'
+            marksInput.value = ''
+        }
+        else if (inputElement >= 60) {
+            user = 'C'
+            showGrade.innerHTML = user
+            showGrade.style.backgroundColor = '#E8E406'
+            showInfo.innerHTML = 'YOU CAN DO MORE!'
+            gradeText.innerHTML = 'Your Grade is:'
+            marksInput.value = ''
+        }
+        else if (inputElement >= 50) {
+            user = 'D'
+            showGrade.innerHTML = user
+            showGrade.style.backgroundColor = '#E84E06'
+            showInfo.innerHTML = 'NOT THE BEST DO BETTER!'
+            gradeText.innerHTML = 'Your Grade is:'
+            marksInput.value = ''
+        }
+        else {
+            user = 'F'
+            showGrade.innerHTML = user
+            showGrade.style.backgroundColor = 'red'
+            showInfo.innerHTML = 'COME BACK NEXT YEAR!'
+            gradeText.innerHTML = 'Your Grade is:'
+            marksInput.value = ''
+        }
+    }
+</script>
