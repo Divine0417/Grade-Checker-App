@@ -25,62 +25,62 @@
 
 </html>
 <script>
-    let marksInput = document.getElementById('marks')
-    let showResult = document.getElementById('result')
-    let showGrade = document.getElementById('grade')
-    let showInfo = document.getElementById('info')
-    let gradeText = document.getElementById('grade-text')
+    let marksInput = document.getElementById('marks');
+    let showResult = document.getElementById('result');
+    let showGrade = document.getElementById('grade');
+    let showInfo = document.getElementById('info');
+    let gradeText = document.getElementById('grade-text');
 
     function checkGrade() {
-        const inputElement = +marksInput.value
+        const inputElement = +marksInput.value;
 
 
         if (inputElement > 100) {
-            gradeText.innerHTML = 'Please enter a valid score between 0 and 100.'
-            marksInput.value = ''
-            showGrade.innerHTML = ''
-            showInfo.innerHTML = ''
-            showGrade.style.backgroundColor = 'transparent'
+            gradeText.innerHTML = 'Please enter a valid score between 0 and 100.';
+            marksInput.value = '';
+            showGrade.innerHTML = '';
+            showInfo.innerHTML = '';
+            showGrade.style.backgroundColor = 'transparent';
         }
         else if (inputElement >= 80) {
-            user = 'A'
-            showGrade.innerHTML = user
-            showGrade.style.backgroundColor = '#06e806'
-            showInfo.innerHTML = 'EXCELLENT WORK!'
-            gradeText.innerHTML = 'Your Grade is:'
-            marksInput.value = ''
+            user = 'A';
+            showGrade.innerHTML = user;
+            showGrade.style.backgroundColor = '#06e806';
+            showInfo.innerHTML = 'EXCELLENT WORK!';
+            gradeText.innerHTML = 'Your Grade is:';
+            marksInput.value = '';
         } 
         else if (inputElement >= 70) {
-            user = 'B'
-            showGrade.innerHTML = user
-            showGrade.style.backgroundColor = '#9BE816'
-            showInfo.innerHTML = 'KEEP IT UP!'
-            gradeText.innerHTML = 'Your Grade is:'
-            marksInput.value = ''
+            user = 'B';
+            showGrade.innerHTML = user;
+            showGrade.style.backgroundColor = '#9BE816';
+            showInfo.innerHTML = 'KEEP IT UP!';
+            gradeText.innerHTML = 'Your Grade is:';
+            marksInput.value = '';
         }
         else if (inputElement >= 60) {
-            user = 'C'
-            showGrade.innerHTML = user
-            showGrade.style.backgroundColor = '#E8E406'
-            showInfo.innerHTML = 'YOU CAN DO MORE!'
-            gradeText.innerHTML = 'Your Grade is:'
-            marksInput.value = ''
+            user = 'C';
+            showGrade.innerHTML = user;
+            showGrade.style.backgroundColor = '#E8E406';
+            showInfo.innerHTML = 'YOU CAN DO MORE!';
+            gradeText.innerHTML = 'Your Grade is:';
+            marksInput.value = '';
         }
         else if (inputElement >= 50) {
-            user = 'D'
-            showGrade.innerHTML = user
-            showGrade.style.backgroundColor = '#E84E06'
-            showInfo.innerHTML = 'NOT THE BEST DO BETTER!'
-            gradeText.innerHTML = 'Your Grade is:'
-            marksInput.value = ''
+            user = 'D';
+            showGrade.innerHTML = user;
+            showGrade.style.backgroundColor = '#E84E06';
+            showInfo.innerHTML = 'NOT THE BEST DO BETTER!';
+            gradeText.innerHTML = 'Your Grade is:';
+            marksInput.value = '';
         }
         else {
-            user = 'F'
-            showGrade.innerHTML = user
-            showGrade.style.backgroundColor = 'red'
-            showInfo.innerHTML = 'COME BACK NEXT YEAR!'
-            gradeText.innerHTML = 'Your Grade is:'
-            marksInput.value = ''
-        }
-    }
+            user = 'F';
+            showGrade.innerHTML = user;
+            showGrade.style.backgroundColor = 'red';
+            showInfo.innerHTML = 'COME BACK NEXT YEAR!';
+            gradeText.innerHTML = 'Your Grade is:';
+            marksInput.value = '';
+        };
+    };
 </script>
