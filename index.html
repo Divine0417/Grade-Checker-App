@@ -35,13 +35,23 @@
         const inputElement = +marksInput.value;
 
 
-        if (inputElement > 100) {
+        if (inputElement < 0 || inputElement > 100) {
             gradeText.innerHTML = 'Please enter a valid score between 0 and 100.';
             marksInput.value = '';
             showGrade.innerHTML = '';
             showInfo.innerHTML = '';
             showGrade.style.backgroundColor = 'transparent';
         }
+        // This can still help us achieve the same thing we are doing in a shorthand
+        
+        // else if (inputElement <= 100 && inputElement >= 80) {
+            //user = 'A';
+            //showGrade.innerHTML = user;
+            //showGrade.style.backgroundColor = '#06e806';
+            //showInfo.innerHTML = 'EXCELLENT WORK!';
+            //gradeText.innerHTML = 'Your Grade is:';
+            //marksInput.value = '';
+        //} 
         else if (inputElement >= 80) {
             user = 'A';
             showGrade.innerHTML = user;
